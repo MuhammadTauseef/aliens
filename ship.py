@@ -19,8 +19,8 @@ class Ship:
 
         # Store a float for the ship's exact horizontal position.
         self.x = float(self.rect.x)
-        
-        # Movement flag; start with a ship that's not moving.
+
+        # Movement flags; start with a ship that's not moving.
         self.moving_right = False
         self.moving_left = False
 
@@ -31,7 +31,7 @@ class Ship:
             self.x += self.settings.ship_speed
         if self.moving_left and self.rect.left > 0:
             self.x -= self.settings.ship_speed
-
+            
         # Update rect object from self.x.
         self.rect.x = self.x
 
