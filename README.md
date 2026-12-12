@@ -18,7 +18,7 @@ python3 alien_invasion.py
 To move use right and left arrow keys
 
 
-| Task.    | Key      |
+| Task    | Key      |
 | -------- | -------- |
 | Move right    | Right arrow key     |
 | Move left    | Left arrow key     |
